@@ -1,0 +1,18 @@
+{
+  "columns": [
+    "Class",
+    "Mean area",
+    "Median area",
+    "Min area",
+    "Max area"
+  ],
+  "data": [
+    [
+      "Crack",
+      0.242447,
+      0.185764,
+      0.013143,
+      0.966601
+    ]
+  ]
+}

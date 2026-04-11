@@ -1,0 +1,23 @@
+{
+  "type": "histogram",
+  "title": "Objects per image distribution",
+  "series": [
+    {
+      "name": "all_classes",
+      "data": [
+        {
+          "x": "0",
+          "y": 0
+        },
+        {
+          "x": "1",
+          "y": 126
+        },
+        {
+          "x": "2",
+          "y": 4
+        }
+      ]
+    }
+  ]
+}
