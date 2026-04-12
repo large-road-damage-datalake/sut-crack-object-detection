@@ -1,14 +1,15 @@
 {
   "type": "treemap",
-  "title": "Class Treemap",
+  "title": "Average area of class objects on image",
   "series": [
     {
       "data": [
         {
           "x": "Crack",
-          "y": 134
+          "y": 24.9907
         }
       ]
     }
-  ]
+  ],
+  "value_unit": "%"
 }

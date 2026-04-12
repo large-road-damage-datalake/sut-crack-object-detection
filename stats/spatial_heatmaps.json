@@ -1,0 +1,10 @@
+{
+  "generated": true,
+  "dir": "visualizations/spatial_heatmaps",
+  "classes": [
+    {
+      "class": "Crack",
+      "file": "visualizations/spatial_heatmaps/Crack.png"
+    }
+  ]
+}

@@ -1,18 +1,31 @@
 {
   "columns": [
     "Class",
-    "Mean area",
-    "Median area",
-    "Min area",
-    "Max area"
+    "Object count",
+    "Avg area (%)",
+    "Max area (%)",
+    "Min area (%)",
+    "Min height (px)",
+    "Min height (%)",
+    "Max height (px)",
+    "Max height (%)",
+    "Avg height (px)",
+    "Avg height (%)"
   ],
   "data": [
     [
       "Crack",
-      0.242447,
-      0.185764,
-      0.013143,
-      0.966601
+      134,
+      24.2447,
+      96.6601,
+      1.3143,
+      184.0,
+      6.0847,
+      4032.0,
+      133.3333,
+      1464.66,
+      47.4542
     ]
-  ]
+  ],
+  "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
 }

@@ -1,12 +1,10 @@
-﻿# Summary
+# Summary
 
-- Dataset package: SUT-Crack Object Detection
-- Source dataset: SUT-Crack (Mendeley Data V6)
-- Task: object detection
-- Image count: 130
-- Annotation count: 134
-- Class setup: 1 (Crack)
-
-Primary references:
-- Dataset DOI: 10.17632/gsbmknrhkv.6
-- Article DOI: 10.1016/j.dib.2023.109642
+- Dataset: SUT-Crack
+- Variant: Object Detection
+- Images in package: 130
+- Annotations in package: 134
+- Classes: 1 (Crack)
+- Source dataset DOI: 10.17632/gsbmknrhkv.6
+- Source paper DOI: 10.1016/j.dib.2023.109642
+- Source institution: Sharif University of Technology
