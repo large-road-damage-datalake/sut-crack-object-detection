@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "basic_info": {
     "id": "sut-crack-object-detection",
-    "name": "SUT-Crack Object Detection",
+    "name": "SUT-Crack",
     "short_name": "sut-crack-od",
     "description": "Object detection subset of SUT-Crack with VOC XML annotations for asphalt pavement crack localization.",
     "year": 2023
