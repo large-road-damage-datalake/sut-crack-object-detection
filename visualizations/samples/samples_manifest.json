@@ -8,9 +8,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_01_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_01_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -22,9 +30,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_02_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_02_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -36,9 +52,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_03_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_03_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -50,9 +74,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_04_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_04_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -64,9 +96,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 960,
+        "height": 1280
+      },
+      "resized_from": {
+        "width": 3024,
+        "height": 4032
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_05_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_05_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -78,9 +118,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_06_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_06_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -92,9 +140,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_07_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_07_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -106,9 +162,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_08_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_08_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -120,9 +184,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_09_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_09_c1_Crack_annotation.xml",
       "slider_ready": true
     },
@@ -134,9 +206,17 @@
       ],
       "num_classes": 1,
       "objects": 1,
+      "image_size": {
+        "width": 1280,
+        "height": 960
+      },
+      "resized_from": {
+        "width": 4032,
+        "height": 3024
+      },
       "annotation_mode": "bbox",
       "annotation_format": "voc",
-      "annotated_file": "annotated/sample_10_c1_Crack_annotated.png",
+      "annotated_file": null,
       "annotation_file": "annotations/sample_10_c1_Crack_annotation.xml",
       "slider_ready": true
     }

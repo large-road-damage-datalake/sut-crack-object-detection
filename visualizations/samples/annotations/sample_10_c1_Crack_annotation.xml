@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <annotation>
 	<folder>my-project-name</folder>
 	<filename>3.jpg</filename>
@@ -6,8 +7,8 @@
 		<database>Unspecified</database>
 	</source>
 	<size>
-		<width>3024</width>
-		<height>4032</height>
+		<width>1280</width>
+		<height>960</height>
 		<depth>3</depth>
 	</size>
 	<object>
@@ -17,9 +18,9 @@
 		<difficult>0</difficult>
 		<bndbox>
 			<xmin>0</xmin>
-			<ymin>2261</ymin>
-			<xmax>3024</xmax>
-			<ymax>2540</ymax>
+			<ymin>718</ymin>
+			<xmax>960</xmax>
+			<ymax>806</ymax>
 		</bndbox>
 	</object>
 </annotation>
