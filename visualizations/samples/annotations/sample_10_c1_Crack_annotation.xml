@@ -7,8 +7,8 @@
 		<database>Unspecified</database>
 	</source>
 	<size>
-		<width>1280</width>
-		<height>960</height>
+		<width>960</width>
+		<height>1280</height>
 		<depth>3</depth>
 	</size>
 	<object>
@@ -19,7 +19,7 @@
 		<bndbox>
 			<xmin>0</xmin>
 			<ymin>718</ymin>
-			<xmax>960</xmax>
+			<xmax>959</xmax>
 			<ymax>806</ymax>
 		</bndbox>
 	</object>
