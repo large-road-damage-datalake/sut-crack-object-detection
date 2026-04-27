@@ -3,8 +3,8 @@
   "dir": "visualizations/spatial_heatmaps",
   "classes": [
     {
-      "class": "Crack",
-      "file": "visualizations/spatial_heatmaps/Crack.png"
+      "class": "crack",
+      "file": "visualizations/spatial_heatmaps/crack.png"
     }
   ]
 }

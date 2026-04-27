@@ -2,12 +2,34 @@
   "total_images": 130,
   "total_annotations": 134,
   "total_classes": 1,
+  "annotated_images": 130,
+  "annotation_coverage": 1.0,
+  "image_resolution_histogram": {
+    "3024x4032": 11,
+    "4032x3024": 119
+  },
+  "resolution_details": [
+    {
+      "resolution": "3024x4032",
+      "count": 11
+    },
+    {
+      "resolution": "4032x3024",
+      "count": 119
+    }
+  ],
   "splits_breakdown": {
     "data": {
       "images": 130,
       "annotations": 134,
+      "annotated_images": 130,
+      "annotation_coverage": 1.0,
       "classes": {
-        "Crack": 134
+        "crack": 134
+      },
+      "image_resolution_histogram": {
+        "3024x4032": 11,
+        "4032x3024": 119
       }
     }
   }
