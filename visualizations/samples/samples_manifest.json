@@ -1,10 +1,10 @@
 {
   "samples": [
     {
-      "file": "sample_01_c1_crack.jpg",
+      "file": "sample_01_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\124.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -20,15 +20,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_01_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_01_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_02_c1_crack.jpg",
+      "file": "sample_02_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\104.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -44,15 +43,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_02_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_02_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_03_c1_crack.jpg",
+      "file": "sample_03_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\6.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -68,15 +66,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_03_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_03_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_04_c1_crack.jpg",
+      "file": "sample_04_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\47.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -92,15 +89,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_04_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_04_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_05_c1_crack.jpg",
+      "file": "sample_05_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\21.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -115,15 +111,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_05_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_05_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_06_c1_crack.jpg",
+      "file": "sample_06_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\34.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -139,15 +134,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_06_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_06_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_07_c1_crack.jpg",
+      "file": "sample_07_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\29.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -163,15 +157,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_07_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_07_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_08_c1_crack.jpg",
+      "file": "sample_08_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\32.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -187,15 +180,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_08_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_08_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_09_c1_crack.jpg",
+      "file": "sample_09_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\12.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -211,15 +203,14 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_09_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_09_c1_Crack_annotation.xml",
       "slider_ready": true
     },
     {
-      "file": "sample_10_c1_crack.jpg",
+      "file": "sample_10_c1_Crack.jpg",
       "source": "D:/PhD/Datasets/object_detection/SUT-Crack/images\\3.jpg",
       "classes": [
-        "crack"
+        "Crack"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -235,8 +226,7 @@
       "annotation_mode": "bbox",
       "annotation_format": "voc",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_10_c1_crack_annotation.xml",
-      "class_map": {},
+      "annotation_file": "annotations/sample_10_c1_Crack_annotation.xml",
       "slider_ready": true
     }
   ],
