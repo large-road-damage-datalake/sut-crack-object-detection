@@ -27,39 +27,30 @@
     }
   },
   "imaging_setup": {
-    "camera": "Road-surface imaging setup from source dataset",
+    "camera": "Samsung Galaxy S20 FE smartphone (7.3 x 5.4 mm sensor, 5.4 mm lens) mounted on a vehicle's rear bumper",
     "camera_viewpoint": [
       "top-down"
     ],
-    "resolution": "3024x4032, 4032x3024",
+    "resolution": "3024x4032",
     "lighting_conditions": "Includes varied lighting, shadows, and oil-stain conditions",
     "capture_height_mm": 672,
     "geotagged": true,
     "resolution_details": [
       {
         "resolution": "3024x4032",
-        "count": 11
-      },
-      {
-        "resolution": "4032x3024",
-        "count": 119
+        "count": 130
       }
     ],
     "resolution_by_country": [
       {
         "name": "Iran",
         "resolutions": [
-          "3024x4032",
-          "4032x3024"
+          "3024x4032"
         ],
         "resolution_details": [
           {
             "resolution": "3024x4032",
-            "count": 11
-          },
-          {
-            "resolution": "4032x3024",
-            "count": 119
+            "count": 130
           }
         ]
       }
@@ -135,9 +126,11 @@
         "annotation_coverage": 1.0,
         "dataset_size": "733.82 MB",
         "dataset_size_bytes": 769469649,
-        "dataset_file_count": 260
+        "dataset_file_count": 260,
+        "annotated": true
       }
-    }
+    },
+    "n_images_in_annotated_splits": 130
   },
   "geographic_coverage": {
     "countries": [
@@ -148,10 +141,10 @@
         "annotation_coverage": 1.0
       }
     ],
-    "temporal_scope": "Published in 2023 (Mendeley Data v6)"
+    "temporal_scope": "Published in 2023 (Mendeley Data v6); captured on Hashemieh Boulevard, Mashhad, Iran"
   },
   "quality_assurance": {
-    "annotation_quality": "Labels published with Mendeley Data dataset release",
+    "annotation_quality": "Pascal VOC bounding boxes published with the Mendeley Data release (the source also provides pixel masks and crack lengths). The label 'Crack' is shown as 'crack'; the raw annotation files are unchanged. 119 of the 130 images are stored rotated (EXIF orientation); sizes are reported in the displayed 3024x4032 orientation, the frame the boxes use.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset"
   },

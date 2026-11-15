@@ -20,6 +20,7 @@ classification, object detection, and segmentation workflows under challenging f
 
 - Original crack imagery for segmentation/object detection: 130 images.
 - Images captured from fixed height: 672 mm above pavement.
+- Captured with a Samsung Galaxy S20 FE smartphone mounted on the rear bumper of a vehicle on Hashemieh Boulevard, Mashhad, Iran.
 - Geotag metadata included (latitude/longitude per image in source dataset).
 - Classification set built by 200x200 cropping, producing over 25,000 patches.
 - Uses the original full-size images for crack localization.
