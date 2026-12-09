@@ -4,7 +4,7 @@
     "id": "sut-crack-object-detection",
     "name": "SUT-Crack",
     "short_name": "sut-crack-od",
-    "description": "Object detection packaging of SUT-Crack based on the 130 original asphalt pavement images with crack annotations.",
+    "description": "SUT-Crack provides 130 asphalt pavement images with crack bounding boxes, captured in Mashhad, Iran.",
     "year": 2023
   },
   "project_context": {
