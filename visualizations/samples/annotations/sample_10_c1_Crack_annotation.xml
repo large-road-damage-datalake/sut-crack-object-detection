@@ -2,7 +2,6 @@
 <annotation>
 	<folder>my-project-name</folder>
 	<filename>3.jpg</filename>
-	<path>/my-project-name/3.jpg</path>
 	<source>
 		<database>Unspecified</database>
 	</source>
